@@ -1,7 +1,7 @@
 """Write one perfect excuse for waking up two hours late.
 
 The dream-meeting excuse: believable panic, ridiculous loyalty,
-and a coffee bribe to close. 24 words, well under the limit.
+and a coffee bribe to close. 23 words, well under the limit.
 """
 
 import os
